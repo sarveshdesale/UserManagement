@@ -1,0 +1,7576 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "ConfigAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/config/actions": {
+      "get": {
+        "tags": [
+          "Actions"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action": {
+      "post": {
+        "tags": [
+          "Actions"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Actions"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Actions"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action/{id}": {
+      "delete": {
+        "tags": [
+          "Actions"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/actiontypes": {
+      "get": {
+        "tags": [
+          "ActionTypes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/actiontype": {
+      "post": {
+        "tags": [
+          "ActionTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ActionTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Action_Types"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/actiontype/{code}": {
+      "delete": {
+        "tags": [
+          "ActionTypes"
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/activities": {
+      "get": {
+        "tags": [
+          "Activities"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Activities"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "data": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "data": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Activities"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "data": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "data": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/activities/{id}": {
+      "get": {
+        "tags": [
+          "Activities"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Activities"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/activitycategory": {
+      "get": {
+        "tags": [
+          "ActivityCategory"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ActivityCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ActivityCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/PM_CFG_TRN_Activity_Category_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/activitycategory/{id}": {
+      "get": {
+        "tags": [
+          "ActivityCategory"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ActivityCategory"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/areas": {
+      "get": {
+        "tags": [
+          "Areas"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/area/{id}": {
+      "get": {
+        "tags": [
+          "Areas"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Areas"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/area": {
+      "post": {
+        "tags": [
+          "Areas"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Areas"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Areas"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/characteristicstypes": {
+      "get": {
+        "tags": [
+          "CharacteristicsTypes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "CharacteristicsTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "CharacteristicsTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_CNF_Param_Characteristics_types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/characteristicstypes/{id}": {
+      "get": {
+        "tags": [
+          "CharacteristicsTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "CharacteristicsTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/default/import": {
+      "post": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/defaults": {
+      "get": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/default/{id}": {
+      "get": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/default/file": {
+      "get": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/default/merge/{toleranceId}": {
+      "get": {
+        "tags": [
+          "DefaultToleranceHeader"
+        ],
+        "parameters": [
+          {
+            "name": "toleranceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/department": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Department"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Department"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Department_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/department/{id}": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationactioncodes": {
+      "get": {
+        "tags": [
+          "DeviationActionCodes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationactioncode/{id}": {
+      "get": {
+        "tags": [
+          "DeviationActionCodes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DeviationActionCodes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationactioncode": {
+      "post": {
+        "tags": [
+          "DeviationActionCodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DeviationActionCodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Action_Codes_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncategories": {
+      "get": {
+        "tags": [
+          "DeviationReasonCategory"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncategory/{category}": {
+      "get": {
+        "tags": [
+          "DeviationReasonCategory"
+        ],
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DeviationReasonCategory"
+        ],
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncategory": {
+      "post": {
+        "tags": [
+          "DeviationReasonCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DeviationReasonCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Category_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncodes": {
+      "get": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncodes/{category}": {
+      "get": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "parameters": [
+          {
+            "name": "category",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncode/{id}": {
+      "get": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/deviationreasoncode": {
+      "post": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/deviationreasoncodes/{id}": {
+      "get": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/deviationreasoncodesbyinspectionplanid/{id}": {
+      "get": {
+        "tags": [
+          "DeviationReasonCode"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/diameter-tolerances/file": {
+      "get": {
+        "tags": [
+          "DiameterTolerance"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/diameter-tolerances/upload-tolerances": {
+      "post": {
+        "tags": [
+          "DiameterTolerance"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/diameter-tolerances": {
+      "get": {
+        "tags": [
+          "DiameterTolerance"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/diameter-tolerances/details/{headerId}": {
+      "get": {
+        "tags": [
+          "DiameterTolerance"
+        ],
+        "parameters": [
+          {
+            "name": "headerId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/diameter-tolerances/{id}": {
+      "delete": {
+        "tags": [
+          "DiameterTolerance"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meters": {
+      "get": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meter/{meterId}": {
+      "get": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "parameters": [
+          {
+            "name": "meterId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "parameters": [
+          {
+            "name": "meterId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meter": {
+      "post": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/events": {
+      "get": {
+        "tags": [
+          "Event"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/event/{id}": {
+      "get": {
+        "tags": [
+          "Event"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Event"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/event": {
+      "post": {
+        "tags": [
+          "Event"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Event"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_Event"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/eventcategories": {
+      "get": {
+        "tags": [
+          "EventCategory"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/eventcategory/{code}": {
+      "get": {
+        "tags": [
+          "EventCategory"
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "EventCategory"
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/eventcategory": {
+      "post": {
+        "tags": [
+          "EventCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "EventCategory"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_Event_Category"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/genericlist": {
+      "get": {
+        "tags": [
+          "GenericLists"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "GenericLists"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "GenericLists"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/genericlist/{id}": {
+      "get": {
+        "tags": [
+          "GenericLists"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "GenericLists"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/genericlistbycode": {
+      "post": {
+        "tags": [
+          "GenericLists"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Generic_Lists_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/higherprocesslevel": {
+      "get": {
+        "tags": [
+          "HigherProcessLevel"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "HigherProcessLevel"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "HigherProcessLevel"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_CFG_MAS_FMEA_Higher_Process_Level"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/higherprocesslevel/{id}": {
+      "get": {
+        "tags": [
+          "HigherProcessLevel"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "HigherProcessLevel"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/holidaylist": {
+      "get": {
+        "tags": [
+          "Holiday"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Holiday"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Holiday"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Holiday_List"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/setweekelyholiday": {
+      "put": {
+        "tags": [
+          "Holiday"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WeekelyHolidayDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WeekelyHolidayDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/WeekelyHolidayDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/weekelyholidaylist": {
+      "get": {
+        "tags": [
+          "Holiday"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/holidaylist/{id}": {
+      "get": {
+        "tags": [
+          "Holiday"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Holiday"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectiontypes": {
+      "get": {
+        "tags": [
+          "InspectionTypes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectiontype/{id}": {
+      "get": {
+        "tags": [
+          "InspectionTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "InspectionTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectiontype": {
+      "post": {
+        "tags": [
+          "InspectionTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "InspectionTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Inspection_Types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/instruments": {
+      "get": {
+        "tags": [
+          "Instruments"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/instrument/{id}": {
+      "get": {
+        "tags": [
+          "Instruments"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Instruments"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/instrument": {
+      "post": {
+        "tags": [
+          "Instruments"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Instruments"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/instrument/history/{id}": {
+      "get": {
+        "tags": [
+          "Instruments"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/instrument/calibrationstatus": {
+      "put": {
+        "tags": [
+          "Instruments"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Instruments_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Instruments_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Instruments_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectioninstrumenttypes": {
+      "get": {
+        "tags": [
+          "InstrumentTypes"
+        ],
+        "parameters": [
+          {
+            "name": "isImage",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectioninstrumenttype/{id}": {
+      "get": {
+        "tags": [
+          "InstrumentTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "InstrumentTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/inspectioninstrumenttype": {
+      "post": {
+        "tags": [
+          "InstrumentTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "InstrumentTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/lines": {
+      "get": {
+        "tags": [
+          "Lines"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/line/{id}": {
+      "get": {
+        "tags": [
+          "Lines"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Lines"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/line/linesbyarea/{id}": {
+      "get": {
+        "tags": [
+          "Lines"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/line": {
+      "post": {
+        "tags": [
+          "Lines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Lines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Lines"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/locations": {
+      "get": {
+        "tags": [
+          "Locations"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/location/{id}": {
+      "get": {
+        "tags": [
+          "Locations"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Locations"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/location": {
+      "post": {
+        "tags": [
+          "Locations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Locations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Location"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/logo": {
+      "get": {
+        "tags": [
+          "Logo"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "CODE1",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": "PRIMARY_LOGO"
+            }
+          },
+          {
+            "name": "CODE2",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": "SECONDARY_LOGO"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Logo"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module}/machinepartbatchdetails": {
+      "get": {
+        "tags": [
+          "MachinePartCycleBatchDetails"
+        ],
+        "parameters": [
+          {
+            "name": "module",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machinepartbatchdetail/{id}": {
+      "get": {
+        "tags": [
+          "MachinePartCycleBatchDetails"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "MachinePartCycleBatchDetails"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machinepartbatchdetail": {
+      "post": {
+        "tags": [
+          "MachinePartCycleBatchDetails"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "MachinePartCycleBatchDetails"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_TRN_Machine_Part_Cycle_Batch_Details"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine/extensions": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine/extension": {
+      "post": {
+        "tags": [
+          "Machines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Machines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineExtensions"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine/process/{machineId}": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "machineId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine/process": {
+      "put": {
+        "tags": [
+          "Machines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineProcessInsertDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineProcessInsertDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MachineProcessInsertDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module}/machine/assignmodule": {
+      "put": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "module",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ids",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machines": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machine": {
+      "post": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine": {
+      "put": {
+        "tags": [
+          "Machines"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Machines"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/machine/{id}": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machinesbyline/{id}": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machines/excluded": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machine/{id}": {
+      "delete": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/machines/activities/{machineId}": {
+      "get": {
+        "tags": [
+          "Machines"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "machineId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/metadata": {
+      "get": {
+        "tags": [
+          "Metadata"
+        ],
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/models": {
+      "get": {
+        "tags": [
+          "Models"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Models"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Models"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelsData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/models/{id}": {
+      "get": {
+        "tags": [
+          "Models"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Models"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/models/activities/assign": {
+      "post": {
+        "tags": [
+          "Models"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ModelActivitiesData"
+                }
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ModelActivitiesData"
+                }
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/ModelActivitiesData"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/models/activities/{Model_Id}": {
+      "get": {
+        "tags": [
+          "Models"
+        ],
+        "parameters": [
+          {
+            "name": "Model_Id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/oeereasoncodes": {
+      "get": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/oeereasoncode/{id}": {
+      "get": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/oeereasoncode": {
+      "post": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/category/oeereasoncodes": {
+      "post": {
+        "tags": [
+          "OEEReasonCodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_CFG_MAS_OEE_Reason_Codes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/opens": {
+      "get": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerances": {
+      "get": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/open/{id}": {
+      "get": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/tolerance/open": {
+      "post": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "OpenTolerance"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Open_Tolerance_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/operations": {
+      "get": {
+        "tags": [
+          "Operations"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/operation/{id}": {
+      "get": {
+        "tags": [
+          "Operations"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Operations"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/operation": {
+      "post": {
+        "tags": [
+          "Operations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Operations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Operations_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/partners/{id}": {
+      "get": {
+        "tags": [
+          "PartnersMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 0
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/partner/{id}": {
+      "get": {
+        "tags": [
+          "PartnersMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "PartnersMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/partner": {
+      "post": {
+        "tags": [
+          "PartnersMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "PartnersMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Partners_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/hierarchy/{id}": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/assignchild": {
+      "put": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "parentPartID",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "childPartID",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module}/parts": {
+      "post": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "module",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part": {
+      "put": {
+        "tags": [
+          "Parts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/{id}": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module}/part/assignmodule": {
+      "put": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "module",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ids",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module_name}/filteredparts": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "module_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module_name}/parts": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "module_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{module_name}/parts/excluded": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "module_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/UploadSopAndDrawingFiles": {
+      "post": {
+        "tags": [
+          "Parts"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "data": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "data": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/attachments/remove/{partID}/{flag}": {
+      "delete": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "partID",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "flag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/GetUploadSopAndDrawingFiles/{id}": {
+      "get": {
+        "tags": [
+          "Parts"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/getChildPartsById/{partId}": {
+      "get": {
+        "tags": [
+          "PartsHierarchy"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "partId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/getAvailablePartsWithChildsById/{partId}": {
+      "get": {
+        "tags": [
+          "PartsHierarchy"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "partId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/config/{MODULE}/getPartHeirarchyById/{partId}": {
+      "get": {
+        "tags": [
+          "PartsHierarchy"
+        ],
+        "parameters": [
+          {
+            "name": "MODULE",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "partId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Result"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/config/plantypes": {
+      "get": {
+        "tags": [
+          "PlanPartTemplateTypes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/plantype/{id}": {
+      "get": {
+        "tags": [
+          "PlanPartTemplateTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "PlanPartTemplateTypes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/plantype": {
+      "post": {
+        "tags": [
+          "PlanPartTemplateTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "PlanPartTemplateTypes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ZN_COM_TRN_Plan_Part_Template_Types_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/plants": {
+      "get": {
+        "tags": [
+          "Plants"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/plant/{id}": {
+      "get": {
+        "tags": [
+          "Plants"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Plants"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/plant": {
+      "post": {
+        "tags": [
+          "Plants"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Plants"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Plant"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/processes": {
+      "get": {
+        "tags": [
+          "Process"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/process": {
+      "post": {
+        "tags": [
+          "Process"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Process"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Process"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/process/{processID}": {
+      "delete": {
+        "tags": [
+          "Process"
+        ],
+        "parameters": [
+          {
+            "name": "processID",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/programnumbers": {
+      "post": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Program_Numbers_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/programnumbers/{id}": {
+      "get": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/part/{partId}/programnumbers": {
+      "get": {
+        "tags": [
+          "ProgramNumbers"
+        ],
+        "parameters": [
+          {
+            "name": "partId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/samplingplan": {
+      "post": {
+        "tags": [
+          "SampleTableHeader"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "input": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/StringStringValuesKeyValuePair"
+                    }
+                  }
+                }
+              },
+              "encoding": {
+                "input": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/samplingplans": {
+      "get": {
+        "tags": [
+          "SampleTableHeader"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/samplingplan/details/{id}": {
+      "get": {
+        "tags": [
+          "SampleTableHeader"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/samplingplan/{id}": {
+      "delete": {
+        "tags": [
+          "SampleTableHeader"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/samplingplan/file": {
+      "get": {
+        "tags": [
+          "SampleTableHeader"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/scheduler/trigger/{storedProcedureName}": {
+      "get": {
+        "tags": [
+          "Scheduler"
+        ],
+        "parameters": [
+          {
+            "name": "storedProcedureName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "flag",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/schedules": {
+      "get": {
+        "tags": [
+          "Schedules"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Schedules"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Schedules"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/schedules/{id}": {
+      "get": {
+        "tags": [
+          "Schedules"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Schedules"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/scheduletemplates": {
+      "get": {
+        "tags": [
+          "SchedulesTemplate"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "SchedulesTemplate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "SchedulesTemplate"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SchedulesTemplateData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/scheduletemplates/{id}": {
+      "get": {
+        "tags": [
+          "SchedulesTemplate"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "SchedulesTemplate"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/shifts": {
+      "get": {
+        "tags": [
+          "ShiftsMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/customshifts": {
+      "get": {
+        "tags": [
+          "ShiftsMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/shift": {
+      "post": {
+        "tags": [
+          "ShiftsMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Shifts_Master_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Shifts_Master_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Shifts_Master_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/spares": {
+      "get": {
+        "tags": [
+          "Spares"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Spares"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Spares"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SparesData"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/spares/{id}": {
+      "get": {
+        "tags": [
+          "Spares"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Spares"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/systemconfig": {
+      "get": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/systemconfig/{id}": {
+      "get": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/systemconfigbycode/{code}": {
+      "get": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/systemconfig/groupupdate": {
+      "put": {
+        "tags": [
+          "SystemConfig"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+                }
+              }
+            },
+            "text/json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+                }
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/GN_CFG_CNF_System_Config_Dto"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/unicode": {
+      "get": {
+        "tags": [
+          "Unicodes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Unicodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Unicodes"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GN_CFG_MAS_Symbol_Unicodes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/unicode/{id}": {
+      "delete": {
+        "tags": [
+          "Unicodes"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action/validations": {
+      "get": {
+        "tags": [
+          "Validations"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action/validations/{actionId}": {
+      "get": {
+        "tags": [
+          "Validations"
+        ],
+        "parameters": [
+          {
+            "name": "actionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action/validation": {
+      "post": {
+        "tags": [
+          "Validations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Validations"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TR_CFG_MAS_Validations"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/action/validation/{id}": {
+      "delete": {
+        "tags": [
+          "Validations"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EY_CFG_MAS_Event_Category": {
+        "type": "object",
+        "properties": {
+          "ECMEC_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMEC_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_CFG_MAS_OEE_Reason_Codes": {
+        "type": "object",
+        "properties": {
+          "ECMORC_Id": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECMORC_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMORC_Subcategory": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMORC_Reason_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMORC_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMORC_Machine_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMORC_Is_Visible": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "ECMORC_Include_In_OEE": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_COM_MAS_Event": {
+        "type": "object",
+        "properties": {
+          "ECME_Event_Id": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECME_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECME_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECME_User_Entry_Allowed": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ECME_Event_Type": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_COM_TRN_Holiday_List": {
+        "type": "object",
+        "properties": {
+          "ECTHL_Id": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECTHL_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTHL_Holiday_Date": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTHL_Working_Mins": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ECTHL_Start_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTHL_End_Time": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_COM_TRN_Machine_Part_Cycle_Batch_Details": {
+        "type": "object",
+        "properties": {
+          "ECTBD_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ECTBD_Machine_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ECTBD_Part_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ECTBD_Cycle_Time": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ECTBD_Batch_Size": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ECTBD_Min_Cycle_Time": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ECTBD_Machine_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTBD_Part_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTBD_Deviation_Precentage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ECTBD_Program_Number": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTBD_Program_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECTBD_Load_Unload_Time": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_EM_CFG_MAS_Energy_Meters_Master": {
+        "type": "object",
+        "properties": {
+          "EECMEM_ID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_MakeID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_ParentID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_ParentType": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_SerialNumber": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_InstallationDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_Organisation_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Location_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Plant_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Area_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Line_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_MachineID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_Feeder_Type": {
+            "maxLength": 18,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_Description": {
+            "maxLength": 200,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_Status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_DeviceConnectionID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_CreatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_UpdatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_UpdatedBy": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_IsUsedForCalculation": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "EECMEM_ShowInDashboardTable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "EECMEM_ShowInDashboardDetails": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_CNF_System_Config_Dto": {
+        "type": "object",
+        "properties": {
+          "GCCSC_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCCSC_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCCSC_Value": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCCSC_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCCSC_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCCSC_SubCategory": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Areas": {
+        "type": "object",
+        "properties": {
+          "GCMA_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMA_Plant_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMA_Plant_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Department_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMD_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMD_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMD_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Deviation_Action_Codes_Master_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMDAC_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMDAC_Short_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDAC_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRC_Short_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRCA_GCMDRC_ID": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Deviation_Reason_Category_Master_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMDRCT_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRCT_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Deviation_Reason_Codes_Master_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMDRC_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMDRC_Short_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRC_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRC_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMDRC_Label": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Generic_Lists_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMGL_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMGL_List_Category": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMGL_List_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMGL_Value1": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMGL_Value2": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMGL_Value3": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Inspection_Types_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMIT_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMIT_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIT_Created_By": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMIT_Created_On": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCMIT_Updated_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIT_Updated_On": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Instruments_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMIN_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIN_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Instrument_Type_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIN_Instrument_Type_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Make": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Range": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Least_Count": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Port": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIN_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_IP_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Next_Calibration_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCMIN_Calibration_Frequency": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIN_Calibration_Frequency_Unit": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Last_Calibration_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCMIN_Owner": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Department": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Attachment_File": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Attachment_File_Base64": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Vendor": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Remark": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMIN_Updated_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMIN_Updated_By_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Lines": {
+        "type": "object",
+        "properties": {
+          "GCML_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCML_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Finish_Product": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Barcode_Counter": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "GCML_BC_Counter_Reset_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCML_Apply_Workflow": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Area_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCML_Area_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Location": {
+        "type": "object",
+        "properties": {
+          "GCML_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCML_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Address1": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Address2": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_City": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCML_Pin": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCML_Organization_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCML_Organization_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Machines": {
+        "type": "object",
+        "properties": {
+          "GCMM_Id": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "GCMM_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_Line_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMM_Line_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_Status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMM_Mac_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_IP_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_SDA_IP_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_Machine_Module": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMM_Model": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMM_Module_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "Machine_Model": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMME_Minor_Stopage": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Open_Tolerance_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMOT_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMOT_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMOT_X": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_X_X": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_X_XX": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_X_XXX": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_X_XXXX": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_Angle": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMOT_Created_Date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "GCMOT_Created_By": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMOT_Created_By_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Operations_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMO_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMO_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMO_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Partners_Master_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMP_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMP_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Address": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Type": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMP_Type_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_PAN_Number": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_GST_Number": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Name1": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Number1": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Email1": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Name2": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Number2": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Contact_Email2": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMP_Added_By": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMP_Added_On": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCMP_Updated_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMP_Updated_On": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Plant": {
+        "type": "object",
+        "properties": {
+          "GCMPL_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMPL_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMPL_Location_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMPL_Location_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Process": {
+        "type": "object",
+        "properties": {
+          "Process_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Process_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "Process_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Program_Numbers_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMPN_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMPN_Program_Number": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMPN_Part_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMPN_Part_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Shifts_Master_Dto": {
+        "type": "object",
+        "properties": {
+          "GCMSM_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Plant_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Shift_Number": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSM_Hours_Per_Day": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMSM_Start_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSM_End_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSM_Shift_Late_Mark_Buffer": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Location": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Non_Delete": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Lunch_Time": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Shift_Allowance_Rate": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "GCMSM_Shift_Allowance_Duration": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSM_Plant_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSM_Location_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GN_CFG_MAS_Symbol_Unicodes": {
+        "type": "object",
+        "properties": {
+          "GCMSU_Id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMSU_Symbol": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSU_Unicode": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "MachineExtensions": {
+        "type": "object",
+        "properties": {
+          "GCMME_Machine_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "GCMME_Minor_Stopage": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMME_Thresold_duration": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "MachineProcessInsertDTO": {
+        "type": "object",
+        "properties": {
+          "MachineID": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ProcessIDs": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ModelActivitiesData": {
+        "type": "object",
+        "properties": {
+          "PCMMA_Model_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "PCMMA_Activity_Id": {
+            "type": "integer",
+            "format": "int64"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ModelsData": {
+        "type": "object",
+        "properties": {
+          "GCMM_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "GCMM_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PM_CFG_TRN_Activity_Category_Dto": {
+        "type": "object",
+        "properties": {
+          "PCTAC_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "PCTAC_Name": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Result": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "data": {
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SchedulesData": {
+        "type": "object",
+        "properties": {
+          "PCMS_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "PCMS_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "PCMS_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "PCMS_Frequency": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "PCMS_Repeat_Every_Unit": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Repeat_Every_Unit_On": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Repeat_Every_Unit_Day": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Repeat_Every_Unit_Month": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Weekday_Numeric_Ordinal": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Created_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "PCMS_Created_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "PCMS_Repeat_Every_Unit_At_Time": {
+            "type": "string",
+            "format": "date-span",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SchedulesTemplateData": {
+        "type": "object",
+        "properties": {
+          "GCMSC_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "GCMSC_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSC_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSC_Frequency": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMSC_Repeat_Every_Unit": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSC_Repeat_Every_Unit_On": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSC_Repeat_Every_Unit_Day": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMSC_Repeat_Every_Unit_Month": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSC_Weekday_Numeric_Ordinal": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSC_Created_By": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "GCMSC_Created_Date": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "GCMSC_Repeat_Every_Unit_At_Time": {
+            "type": "string",
+            "format": "date-span",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SparesData": {
+        "type": "object",
+        "properties": {
+          "GCMS_Id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "GCMS_Section": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Cost": {
+            "type": "number",
+            "format": "double"
+          },
+          "GCMS_Model": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Critical_Flag": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMS_Used_For": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Supplier_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Lead_Time": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Stock_In_Hand": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMS_Min_Stock": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMS_Max_Stock": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMS_Unit_Of_Measure": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Rack_No": {
+            "type": "string",
+            "nullable": true
+          },
+          "GCMS_Last_Consumption_Qty": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "GCMS_Last_Consumption_Date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "GCMS_Verified_On": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "StringStringValuesKeyValuePair": {
+        "type": "object",
+        "properties": {
+          "Key": {
+            "type": "string",
+            "nullable": true
+          },
+          "Value": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "TR_CFG_MAS_Action_Types": {
+        "type": "object",
+        "properties": {
+          "TRCMAT_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMAT_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TR_CFG_MAS_Actions": {
+        "type": "object",
+        "properties": {
+          "TRCMA_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "TRCMA_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMA_Action_Type": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMA_Previous_Actions": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMA_Description": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMA_Action_Type_Reference": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "TR_CFG_MAS_Validations": {
+        "type": "object",
+        "properties": {
+          "TRCMV_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TRCMV_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMV_Action_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Action_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMV_Length_Check": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "TRCMV_Length_Check_Size": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TRCMV_Barcode_Substring_Check": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "TRCMV_Substring": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMV_Barcode_Column_Check": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "TRCMV_Barcode_Column_Check_Table": {
+            "type": "string",
+            "nullable": true
+          },
+          "TRCMV_Barcode_Column_Check_Column": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeekelyHolidayDto": {
+        "type": "object",
+        "properties": {
+          "day1": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "day2": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "day3": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZN_CFG_MAS_FMEA_Higher_Process_Level": {
+        "type": "object",
+        "properties": {
+          "ZCMPL_Id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ZCMPL_Name": {
+            "type": "string",
+            "nullable": true
+          },
+          "ZCMPL_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZN_COM_CNF_Param_Characteristics_types_Dto": {
+        "type": "object",
+        "properties": {
+          "ZCCPCT_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ZCCPCT_Description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ZN_COM_TRN_Plan_Part_Template_Types_Dto": {
+        "type": "object",
+        "properties": {
+          "ZCTPPTT_ID": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ZCTPPT_Template_Code": {
+            "type": "string",
+            "nullable": true
+          },
+          "ZCTPPT_Active": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

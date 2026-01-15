@@ -1,0 +1,142 @@
+{
+    "info": {
+        "_postman_id": "b6a7b8c9-d0e1-4f2a-9b3c-5d6e7f8a9b0c",
+        "name": "UserMaster CRUD",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Get All User Masters",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/config/user-masters",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "config",
+                        "user-masters"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Get Single User Master",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/config/user-master/:id",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "config",
+                        "user-master",
+                        ":id"
+                    ],
+                    "variable": [
+                        {
+                            "key": "id",
+                            "value": "1",
+                            "description": "User ID"
+                        }
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Create User Master",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\r\n  \"ECMUM_UserName\": \"testuser\",\r\n  \"ECMUM_Email\": \"test@example.com\",\r\n  \"ECMUM_Password\": \"password123\",\r\n  \"ECMUM_RoleID\": 1,\r\n  \"ECMUM_IsActive\": true,\r\n  \"ECMUM_CreatedBy\": 1\r\n}"
+                },
+                "url": {
+                    "raw": "{{baseUrl}}/config/user-master",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "config",
+                        "user-master"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Update User Master",
+            "request": {
+                "method": "PUT",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\r\n  \"ECMUM_ID\": 1,\r\n  \"ECMUM_UserName\": \"updateduser\",\r\n  \"ECMUM_Email\": \"updated@example.com\",\r\n  \"ECMUM_Password\": \"newpassword123\",\r\n  \"ECMUM_RoleID\": 2,\r\n  \"ECMUM_IsActive\": true,\r\n  \"ECMUM_UpdatedBy\": 1\r\n}"
+                },
+                "url": {
+                    "raw": "{{baseUrl}}/config/user-master",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "config",
+                        "user-master"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Delete User Master",
+            "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/config/user-master/:id",
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "path": [
+                        "config",
+                        "user-master",
+                        ":id"
+                    ],
+                    "variable": [
+                        {
+                            "key": "id",
+                            "value": "1",
+                            "description": "User ID"
+                        }
+                    ]
+                }
+            },
+            "response": []
+        }
+    ],
+    "variable": [
+        {
+            "key": "baseUrl",
+            "value": "http://localhost:5000",
+            "type": "string"
+        }
+    ]
+}

@@ -1,0 +1,515 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Backend",
+    "version": "1.0"
+  },
+  "paths": {
+    "/config/departments": {
+      "get": {
+        "tags": [
+          "Department"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/department": {
+      "post": {
+        "tags": [
+          "Department"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Department"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Department"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Department"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/department/{id}": {
+      "delete": {
+        "tags": [
+          "Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meters": {
+      "get": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meter/{meterId}": {
+      "get": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "parameters": [
+          {
+            "name": "meterId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "parameters": [
+          {
+            "name": "meterId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/energy-meter": {
+      "post": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "EnergyMeter"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_EM_CFG_MAS_Energy_Meters_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/user-masters": {
+      "get": {
+        "tags": [
+          "UserMaster"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/user-master/{id}": {
+      "get": {
+        "tags": [
+          "UserMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "UserMaster"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/config/user-master": {
+      "post": {
+        "tags": [
+          "UserMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "UserMaster"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EY_COM_MAS_User_Master"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Department": {
+        "type": "object",
+        "properties": {
+          "DepartmentId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DepartmentName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_COM_MAS_User_Master": {
+        "type": "object",
+        "properties": {
+          "ECMUM_ID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECMUM_UserName": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "ECMUM_Email": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "ECMUM_Password": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "ECMUM_RoleName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ECMUM_IsActive": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "ECMUM_CreatedBy": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECMUM_CreatedDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ECMUM_UpdatedBy": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "ECMUM_UpdatedDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "ECMUM_Remark": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "ECMUM_DepartmentID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DepartmentName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EY_EM_CFG_MAS_Energy_Meters_Master": {
+        "type": "object",
+        "properties": {
+          "EECMEM_ID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_MakeID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_ParentID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_ParentType": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_SerialNumber": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_InstallationDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_Organisation_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Location_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Plant_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Area_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_Line_ID": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_MachineID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_Feeder_Type": {
+            "maxLength": 18,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_Description": {
+            "maxLength": 200,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "EECMEM_Status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "EECMEM_DeviceConnectionID": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_CreatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_UpdatedAt": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "EECMEM_UpdatedBy": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "EECMEM_IsUsedForCalculation": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "EECMEM_ShowInDashboardTable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "EECMEM_ShowInDashboardDetails": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
